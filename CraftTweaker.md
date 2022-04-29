@@ -61,3 +61,6 @@ Usually the Attack Nearest Target goals have a priority of 2.<br />
 An example would be the following: <br />
 `AITweaks.addAttackNearestTweak(<entitytype:minecraft:chicken>, <entitytype:minecraft:player>, 2, true);` <br />
 Which will add the Attack Nearest Target AI goal so that the chicken actively attack set target.<br />
+
+## Example
+You can find an example script [here](https://gist.github.com/Mrbysco/371f6f7e49a3698c500887a7aeb6d670)
